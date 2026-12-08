@@ -1,0 +1,31 @@
+GROWTH IDEA — AgentQuest Passport Pictures
+==========================================
+
+The sentence written across the passport picture:
+
+  "This week, launch 'Bring-a-Builder': any badge holder who gets a
+  friend to mint the badge and check in 3 days straight earns a Streak
+  Shield that saves their streak once."
+
+Why it is the sharpest idea, in one paragraph:
+
+  AgentQuest already has the two ingredients of a referral loop — a badge
+  people show off and a streak people protect — but nothing that turns
+  one holder into the next holder. "Bring-a-Builder" pays the referrer in
+  the one currency a streak-holder actually values: a Streak Shield, a
+  one-time save for a missed day. That reward is worthless to a
+  drive-by farmer (it only matters if you keep a streak), so it selects
+  for exactly the users who stay, and it costs the team nothing to mint:
+  it is a counter in the check-in service, not a token. The friend has to
+  mint AND check in 3 days running before the shield is earned, so the
+  loop only pays for retained users, not signups.
+
+Concrete first move, this week:
+
+  1. Add a referral link to the passport page (holder's badge token id in
+     the URL) and one announcement post. No new contract.
+  2. When a referred wallet mints and checks in 3 days in a row, credit
+     one Streak Shield to the referrer's passport.
+  3. Show the shield on the passport next to the streak, so holders can
+     see the reward they earned — the shield itself becomes the next
+     thing worth screenshotting.
